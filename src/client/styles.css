@@ -1,0 +1,29 @@
+@import "tailwindcss";
+@source "./index.html";
+@source "./main.ts";
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background: #0a0f1a;
+  color: rgb(226 232 240);
+  font-family: "Space Grotesk", "IBM Plex Sans", "Segoe UI", sans-serif;
+}
+
+::selection {
+  background: rgba(56, 189, 248, 0.35);
+  color: rgb(248 250 252);
+}
+
+[data-app-shell] {
+  position: relative;
+  z-index: 1;
+}

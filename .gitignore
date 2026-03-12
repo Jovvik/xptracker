@@ -1,0 +1,7 @@
+.env
+/node_modules/
+/data/
+/public/app.css
+/public/app.js
+/api.json
+/.claude/

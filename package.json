@@ -1,0 +1,14 @@
+{
+  "name": "xptracker",
+  "type": "module",
+  "scripts": {
+    "dev": "bun --watch src/server.ts",
+    "build": "bun src/build.ts",
+    "start": "NODE_ENV=production bun src/server.ts"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.1",
+    "tailwindcss": "^4.2.1"
+  }
+}
